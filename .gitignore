@@ -1,0 +1,9 @@
+# Compiled artifacts & IDE metadata
+*.class
+*.pyc
+__pycache__/
+.pytest_cache/
+node_modules/
+*.metadata.json
+.DS_Store
+Thumbs.db
